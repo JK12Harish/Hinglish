@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Hinglish - AI English Tutor</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0fdfa;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    color: #047857;
+    font-size: 40px;
+}
+
+button {
+    background: #047857;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>HINGLISH</h1>
+
+<h2>AI English Speaking Tutor</h2>
+
+<p>Think in Hindi. Speak in English.</p>
+
+<button onclick="openApp()">
+    Start Learning
+</button>
+
+<p>Developed by Harish Kumar Sharma</p>
+
+<script>
+function openApp() {
+    window.location.href =
+    "https://script.google.com/macros/s/AKfycbzAB2_1KndVwtgSfpu9r5H2h-3Ftfdyp5z7hk-aZvvHo6gglEuV_gYJU1KptrcujlmkeA/exec";
+}
+</script>
+
+</body>
+</html>
